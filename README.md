@@ -1,5 +1,7 @@
 # The exocentric lathe in Python
 
+[**Read the six research deposits on dimensional phase slips**](series/README.md) · [Download the grayscale editions, original notebook and Python experiments](https://github.com/DougYouvan/exocentric-lathe/releases/tag/v1.1.0)
+
 Python edition of Douglas C. Youvan’s *An Exocentric Derivative for Any Object*, Example 20. The supplied example starts with the original off-axis green diamond and recovers the cut profile from the overlap of a moving circular blade. It follows that profile around the spindle to produce the two four-turn models saved in the Mathematica notebook.
 
 ![Blade paths, path density, and the mixed-handed helix](Exocentric_Lathe_Preview.jpg)
